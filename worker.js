@@ -13,6 +13,7 @@ export default {
       return new Response("POST only", { status: 405, headers: CORS });
     }
 
+    
     try {
       const body = await request.json();
       const action = body.action || "chat";
